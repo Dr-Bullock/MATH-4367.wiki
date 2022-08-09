@@ -4,4 +4,7 @@ Welcome to the MATH-4367 wiki!
 
 ![George Cantor](https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor)
 
+![image](https://user-images.githubusercontent.com/110934445/183742510-7c695946-969b-4065-b9c1-0213933589ba.png)
+
+
 George Cantor was really cool and did some really awesome MATH!
